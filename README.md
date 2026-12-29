@@ -18,7 +18,7 @@ Requires macOS 14.4 or later. Apple silicon is recommended for 4K playback. If y
 |:--|:--|:--|--:|--:|
 | 01 | [Harbor Shadows](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/01-Harbor.dwall) | [空港舰影](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/01-Harbor.dwall) | 02:30 | [0.218 GB](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/01-Harbor.dwall) |
 | 02 | [The Wandering Earth](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/02-Earth.dwall) | [流浪地球](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/02-Earth.dwall) | 00:40 | [0.149 GB](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/02-Earth.dwall) |
-| 03 | [Light’s Return](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/03-Light.dwall) | [光之归途](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/03-Light.dwall) | 01:36 | [0.818 GB](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/03-Light.dwall) |
+| 03 | [Light’s Return](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/03-Light.dwall) | [光之归途](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/03-Light.dwall) | 01:36 | [0.505 GB](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/03-Light.dwall) |
 | 04 | [Skyward](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/04-Elevator.dwall) | [云海天梯](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/04-Elevator.dwall) | 04:00 | [1.233 GB](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/04-Elevator.dwall) |
 | 05 | [Stellar Works](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/05-Stellar-Engineering.dwall) | [恒星工程](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/05-Stellar-Engineering.dwall) | 01:00 | [0.847 GB](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/05-Stellar-Engineering.dwall) |
 | 06 | [Ring Gleaners](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/06-Ice-Harvest.dwall) | [星环拾荒](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/06-Ice-Harvest.dwall) | 03:28 | [1.875 GB](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/06-Ice-Harvest.dwall) |
@@ -26,6 +26,8 @@ Requires macOS 14.4 or later. Apple silicon is recommended for 4K playback. If y
 | 08 | [The United Fleet](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/08-United-Fleet.dwall) | [联合舰队](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/08-United-Fleet.dwall) | 01:00 | [0.507 GB](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/08-United-Fleet.dwall) |
 | 09 | [Venus Cloud Tops](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/09-Venus.dwall) | [金星云顶](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/09-Venus.dwall) | 00:48 | [1.800 GB](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/09-Venus.dwall) |
 | 10 | [Exodus](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/10-Solar-Sails.dwall) | [远征之帆](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/10-Solar-Sails.dwall) | 00:48 | [0.944 GB](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/10-Solar-Sails.dwall) |
+
+Each theme contains one video and one poster. All displays use the same video, cropped from the center to fill the screen.
 
 Themes 06 and 07 retain their full running times and 3840 × 2400 resolution at 60 fps in smaller HEVC files. Theme 09 appears as 金星舰队 in the player. GitHub’s automatic source archives do not include the films.
 
@@ -40,6 +42,8 @@ Alex Liu 创作的十部科幻短片，专为 Mac 桌面循环播放设计。每
 3. 在屏幕顶部的菜单栏切换主题、暂停播放或恢复原有桌面。
 
 系统要求为 macOS 14.4 或更高版本。播放 4K 主题建议使用 Apple 芯片 Mac。如果已安装带墙纸扩展或屏保联动的版本，请保留原应用。
+
+每个主题仅含一条影片和一张封面。内屏和外接屏共用同一条影片，播放器会居中裁切以铺满屏幕。
 
 06 和 07 采用体积更小的 HEVC 编码，保留完整时长、3840 × 2400 分辨率和每秒 60 帧。09《金星云顶》导入后在菜单中显示为「金星舰队」。GitHub 自动生成的源码压缩包不含主题影片。
 
