@@ -12,8 +12,6 @@ Ten science fiction films by Alex Liu, designed to loop on your Mac desktop. Dow
 
 Requires macOS 14.4 or later. Apple silicon is recommended for 4K playback. If you already use the edition with a wallpaper extension or screen saver, keep that installation.
 
-**Already imported theme 09?** Update to DynaWall-A 3.1 (build 8) and reopen the player. Venus Cloud Tops appears as **金星云顶** in the menu. You can keep your existing theme file.
-
 ### If macOS can’t verify DynaWall-A
 
 Only continue if you trust the download source and are sure the app hasn’t been modified. If macOS says the app is damaged or will harm your Mac, stop here.
@@ -59,8 +57,6 @@ Alex Liu 创作的十部科幻短片，专为 Mac 桌面循环播放设计。每
 3. 在屏幕顶部的菜单栏切换主题、暂停播放或恢复原有桌面。
 
 系统要求为 macOS 14.4 或更高版本。播放 4K 主题建议使用 Apple 芯片 Mac。如果已安装带墙纸扩展或屏保联动的版本，请保留原应用。
-
-**已导入 09《金星云顶》？** 更新到 DynaWall-A 3.1（构建 8）后重新打开播放器，菜单就会显示「金星云顶」，无需重新下载主题。
 
 ### 首次打开时提示「Apple 无法验证 DynaWall-A」
 
