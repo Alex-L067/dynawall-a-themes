@@ -12,6 +12,8 @@ Ten science fiction films by Alex Liu, designed to loop on your Mac desktop. Dow
 
 Requires macOS 14.4 or later. Apple silicon is recommended for 4K playback. If you already use the edition with a wallpaper extension or screen saver, keep that installation.
 
+**Already imported theme 09?** Update to DynaWall-A 3.1 (build 8) and reopen the player. Venus Cloud Tops appears as **金星云顶** in the menu. You can keep your existing theme file.
+
 ### If macOS can’t verify DynaWall-A
 
 Only continue if you trust the download source and are sure the app hasn’t been modified. If macOS says the app is damaged or will harm your Mac, stop here.
@@ -44,7 +46,7 @@ Choose a **.dwall** file below. GitHub’s **Source code** archives for this rel
 
 Each theme contains one video and one poster. All displays use the same video, cropped from the center to fill the screen.
 
-Themes 06 and 07 retain their full running times and 3840 × 2400 resolution at 60 fps in smaller HEVC files. Theme 09 appears as 金星舰队 in the player.
+Themes 06 and 07 retain their full running times and 3840 × 2400 resolution at 60 fps in smaller HEVC files.
 
 ## 中文说明
 
@@ -57,6 +59,8 @@ Alex Liu 创作的十部科幻短片，专为 Mac 桌面循环播放设计。每
 3. 在屏幕顶部的菜单栏切换主题、暂停播放或恢复原有桌面。
 
 系统要求为 macOS 14.4 或更高版本。播放 4K 主题建议使用 Apple 芯片 Mac。如果已安装带墙纸扩展或屏保联动的版本，请保留原应用。
+
+**已导入 09《金星云顶》？** 更新到 DynaWall-A 3.1（构建 8）后重新打开播放器，菜单就会显示「金星云顶」，无需重新下载主题。
 
 ### 首次打开时提示「Apple 无法验证 DynaWall-A」
 
@@ -72,6 +76,6 @@ Alex Liu 创作的十部科幻短片，专为 Mac 桌面循环播放设计。每
 
 每个主题仅含一条影片和一张封面。内屏和外接屏共用同一条影片，播放器会居中裁切以铺满屏幕。
 
-06 和 07 采用体积更小的 HEVC 编码，保留完整时长、3840 × 2400 分辨率和每秒 60 帧。09《金星云顶》导入后在菜单中显示为「金星舰队」。
+06 和 07 采用体积更小的 HEVC 编码，保留完整时长、3840 × 2400 分辨率和每秒 60 帧。
 
 [SHA-256 checksums · 文件校验清单](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/SHA256SUMS.txt)
