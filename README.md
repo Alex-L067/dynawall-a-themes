@@ -12,7 +12,22 @@ Ten science fiction films by Alex Liu, designed to loop on your Mac desktop. Dow
 
 Requires macOS 14.4 or later. Apple silicon is recommended for 4K playback. If you already use the edition with a wallpaper extension or screen saver, keep that installation.
 
+### If macOS can’t verify DynaWall-A
+
+Only continue if you trust the download source and are sure the app hasn’t been modified. If macOS says the app is damaged or will harm your Mac, stop here.
+
+1. Click **Done** in the alert.
+2. Open **Apple menu  → System Settings → Privacy & Security**.
+3. Scroll to **Security** and find the message about **DynaWall-A**.
+4. Click **Open Anyway**. Authenticate if prompted, then click **Open** to confirm.
+
+Next time, double-click DynaWall-A as usual. If the button is missing, try opening the app again and return to Settings within an hour. [Apple’s guide](https://support.apple.com/en-us/102445)
+
 ## Downloads · 主题下载
+
+Choose a **.dwall** file below. GitHub’s **Source code** archives for this release contain only the README.
+
+请点击下表中的作品名下载 **.dwall** 主题文件。GitHub 自动生成的 **Source code** 压缩包里只有说明文档，无需下载。
 
 | # | Film | 作品 | Loop · 时长 | Download · 下载 |
 |:--|:--|:--|--:|--:|
@@ -29,7 +44,7 @@ Requires macOS 14.4 or later. Apple silicon is recommended for 4K playback. If y
 
 Each theme contains one video and one poster. All displays use the same video, cropped from the center to fill the screen.
 
-Themes 06 and 07 retain their full running times and 3840 × 2400 resolution at 60 fps in smaller HEVC files. Theme 09 appears as 金星舰队 in the player. GitHub’s automatic source archives do not include the films.
+Themes 06 and 07 retain their full running times and 3840 × 2400 resolution at 60 fps in smaller HEVC files. Theme 09 appears as 金星舰队 in the player.
 
 ## 中文说明
 
@@ -43,8 +58,20 @@ Alex Liu 创作的十部科幻短片，专为 Mac 桌面循环播放设计。每
 
 系统要求为 macOS 14.4 或更高版本。播放 4K 主题建议使用 Apple 芯片 Mac。如果已安装带墙纸扩展或屏保联动的版本，请保留原应用。
 
+### 首次打开时提示「Apple 无法验证 DynaWall-A」
+
+请先确认下载来源可信、应用未被篡改。如果提示应用「已损坏」或「将损坏你的电脑」，请停止操作。
+
+1. 在弹窗中点「**完成**」，保留应用。
+2. 打开左上角的苹果菜单 ，选择「**系统设置**」。
+3. 进入「**隐私与安全性**」，向下滚动到「安全性」，找到 **DynaWall-A** 被阻止打开的提示。
+4. 点「**仍要打开**」，按提示使用触控 ID 或输入 Mac 登录密码。
+5. 再次弹出确认窗口时，点「**打开**」。以后双击应用即可正常启动。
+
+如果没看到「仍要打开」，请再尝试打开一次应用，并在一小时内返回该设置页。[查看 Apple 官方说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)
+
 每个主题仅含一条影片和一张封面。内屏和外接屏共用同一条影片，播放器会居中裁切以铺满屏幕。
 
-06 和 07 采用体积更小的 HEVC 编码，保留完整时长、3840 × 2400 分辨率和每秒 60 帧。09《金星云顶》导入后在菜单中显示为「金星舰队」。GitHub 自动生成的源码压缩包不含主题影片。
+06 和 07 采用体积更小的 HEVC 编码，保留完整时长、3840 × 2400 分辨率和每秒 60 帧。09《金星云顶》导入后在菜单中显示为「金星舰队」。
 
 [SHA-256 checksums · 文件校验清单](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/SHA256SUMS.txt)
