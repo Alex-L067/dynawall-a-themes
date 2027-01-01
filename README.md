@@ -2,7 +2,7 @@
 
 [Gallery](https://dynawall-a.vercel.app/) · [Mac player 3.1](https://dynawall-a.vercel.app/downloads/DynaWall-A-3.1-Mac.zip) · [中文说明](#中文说明)
 
-Twelve science fiction films by Alex Liu, designed to loop on your Mac desktop. Download just the themes you want. Each `.dwall` works independently.
+Thirteen science fiction films by Alex Liu, designed to loop on your Mac desktop. Download just the themes you want. Each `.dwall` works independently.
 
 ### Quick start
 
@@ -43,6 +43,7 @@ Choose a **.dwall** file below. GitHub’s **Source code** archives for this rel
 | 10 | [Exodus](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/10-Solar-Sails.dwall) | [远征之帆](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/10-Solar-Sails.dwall) | 00:48 | [0.944 GB](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/10-Solar-Sails.dwall) |
 | 11 | [Redtail One](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/11-Redtail-One.dwall) | [红尾领航](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/11-Redtail-One.dwall) | 00:40 | [0.441 GB](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/11-Redtail-One.dwall) |
 | 12 | [Reentry](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/12-Reentry.dwall) | [重返大气](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/12-Reentry.dwall) | 02:28 | [1.111 GB](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/12-Reentry.dwall) |
+| 13 | [Lunar Express](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/13-Lunar-Express.dwall) | [月面弹射 · Lunar Express](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/13-Lunar-Express.dwall) | 00:43 | [0.618 GB](https://github.com/Alex-L067/dynawall-a-themes/releases/download/themes-2026.12.29/13-Lunar-Express.dwall) |
 
 Each theme contains one video and one poster. All displays use the same video, cropped from the center to fill the screen.
 
@@ -52,7 +53,7 @@ Themes 06 and 07 retain their full running times and 3840 × 2400 resolution at 
 
 [群星之间 · 在线展厅](https://dynawall-a.vercel.app/?lang=zh) · [下载 Mac 播放器 3.1](https://dynawall-a.vercel.app/downloads/DynaWall-A-3.1-Mac.zip)
 
-Alex Liu 创作的十二部科幻短片，专为 Mac 桌面循环播放设计。每个主题都可以独立使用，挑选喜欢的下载即可。
+Alex Liu 创作的十三部科幻短片，专为 Mac 桌面循环播放设计。每个主题都可以独立使用，挑选喜欢的下载即可。
 
 1. 下载并解压播放器，将 DynaWall-A 拖入「应用程序」。
 2. 点击上表中的作品名下载主题。打开播放器，导入一个或多个 `.dwall` 文件。以后双击新的主题文件即可添加。
